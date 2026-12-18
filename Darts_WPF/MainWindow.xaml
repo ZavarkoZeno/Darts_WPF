@@ -5,13 +5,23 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Darts_WPF"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Darts" Height="600" Width="1000">
     <Grid>
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="200*"/>
+            <ColumnDefinition Width="200"/>
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
+        <DataGrid x:Name="dataGrid" Grid.Column="1" SelectionChanged="kijeloles"/>
+        <StackPanel>
+            <Image x:Name="kep" Width="200"/>
+            <Label x:Name="nev"  Content="Játékos neve" FontSize="20"></Label>
+            <Button x:Name="uj" Content="Új játékos" HorizontalAlignment="Center" Margin="0,87,0,0" VerticalAlignment="Top" Height="40" Width="88" Click="uj_Click"/>
+            <Button x:Name="torles" Content="Törlés" HorizontalAlignment="Center" Margin="0,87,0,0" VerticalAlignment="Top" Height="40" Width="88" Click="torles_Click"/>
+            <Button x:Name="modositas" Content="Játékos módosítása" HorizontalAlignment="Center" Margin="0,87,0,0" VerticalAlignment="Top" Height="40" Width="88" Click="modositas_Click"/>
+            <Button x:Name="frissites" Content="Frissítés" HorizontalAlignment="Center" Margin="0,87,0,0" VerticalAlignment="Top" Height="40" Width="88" Click="frissites_Click"/>
+        </StackPanel>
         
+
 
     </Grid>
 </Window>
